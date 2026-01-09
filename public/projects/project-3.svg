@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="30" y="30" width="740" height="440" rx="6" fill="#ffb400" opacity="0.08"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="28" fill="#111" font-family="Arial">Project 3 — Social</text>
+</svg>

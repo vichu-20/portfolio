@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="100%" height="100%" fill="#f3f4f6"/>
+  <rect x="28" y="28" width="744" height="444" rx="12" fill="#111827" opacity="0.05"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="28" fill="#111" font-family="Arial">Project 6 — Film Poster</text>
+</svg>

@@ -4,14 +4,8 @@
   --background: #ffffff;
   --foreground: #171717;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
+/* Removed invalid @theme at-rule (not supported by standard CSS). If you need theme tokens,
+   define them on :root or use a CSS-in-JS / build-time solution. */
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
@@ -24,3 +18,23 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Reset and helpers used by the portfolio layout */
+:root { box-sizing: border-box; }
+:where(*, *::before, *::after) { box-sizing: inherit; }
+
+html, body { margin: 0; padding: 0; }
+
+.watermark-number {
+  font-weight: 800;
+  color: rgba(0,0,0,0.06);
+  user-select: none;
+}
+
+.rotate-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.shadow-inner { box-shadow: inset 0 4px 8px rgba(0,0,0,0.04); }
+

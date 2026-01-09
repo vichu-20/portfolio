@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <rect width="100%" height="100%" fill="#ffb400"/>
+  <g transform="translate(260,260)">
+    <circle r="88" fill="#fff" opacity="0.08" />
+    <circle r="100" fill="#ffffff" stroke="#000" stroke-opacity="0.06" />
+    <text x="0" y="6" font-size="48" text-anchor="middle" fill="#222" font-family="Arial">R</text>
+  </g>
+</svg>
