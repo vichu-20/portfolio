@@ -12,15 +12,14 @@ export default function Home() {
           <div className="md:col-span-7 space-y-4">
             <div className="inline-flex items-center gap-3">
               <span className="w-9 h-9 rounded-full bg-[#ffb400] shadow-md" />
-              <span className="text-sm text-zinc-700">Creative Visual</span>
+             
             </div>
 
             <h1 className="text-4xl md:text-[96px] md:leading-[0.85] leading-tight font-extrabold tracking-tight text-[#222]">
-              <span className="inline-block mr-4 md:mr-6">PORTO</span>
+              <span className="inline-block mr-4 md:mr-6">PORT</span>
               <span className="block md:ml-20">FOLIO<span className="text-[#ffb400]">.</span></span>
             </h1>
 
-            <p className="text-sm md:text-base text-zinc-600 mt-2">Selected Best · Graphic Design Unit 2025</p>
 
             <div className="mt-6 md:mt-8 text-zinc-500 text-sm flex items-center gap-6">
               <div className="flex items-center gap-4">
