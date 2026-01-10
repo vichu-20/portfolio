@@ -40,7 +40,7 @@ export default function Home() {
               <img
                 src="/images/img1.png"
                 alt="Athul Vishnu"
-                className="md:absolute md:right-6 md:top-14 md:w-[400px] md:h-[360px] w-72 h-64 object-cover rounded-[28px] shadow-lg md:-translate-y-10"
+                className="md:absolute md:right-6 md:top-14 md:w-[400px] md:h-[360px] w-72 h-64 object-cover rounded-[28px] md:-translate-y-10"
               />
             </div>
           </div>
@@ -71,13 +71,13 @@ export default function Home() {
               <div className="mt-3 flex flex-col gap-3">
                 <div className="flex items-center gap-3">
                   <a href="https://www.instagram.com/_vichu_20/" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
-                    <img src="/icons/instagram.svg" alt="instagram" className="w-5 h-5" />
+                    <img src="/images/instagram.png" alt="instagram" className="w-5 h-5 object-contain" />
                   </a>
                   <a href="https://x.com/vichu_20" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
-                    <img src="/icons/twitter.svg" alt="twitter" className="w-5 h-5" />
+                    <img src="/images/twitter.png" alt="twitter" className="w-5 h-5 object-contain" />
                   </a>
                   <a href="https://www.linkedin.com/in/athulvishnu" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
-                    <img src="/icons/linkedin.svg" alt="linkedin" className="w-5 h-5" />
+                    <img src="/images/linkedin.png" alt="linkedin" className="w-5 h-5 object-contain" />
                   </a>
                 </div>
 
@@ -85,6 +85,10 @@ export default function Home() {
                   <li>athulvishnu4601@gmail.com</li>
                   <li>+91 6238727259</li>
                 </ul>
+                <div className="mt-3">
+                  <h4 className="text-sm font-semibold">Resume</h4>
+                  <a href="https://drive.google.com/file/d/1YvgAUCRaluiPIIMYHd9aI1GOqUWg01hy/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-sm text-[#ffb400] mt-2 inline-block">Open Resume</a>
+                </div>
               </div>
             </div>
           </div>
@@ -110,6 +114,7 @@ export default function Home() {
                   <div>
                     <div className="font-medium">AMTTI, Varkala, Kerala</div>
                     <div className="text-xs text-zinc-600">Teacher Training Course | 2019 – 2021</div>
+                {/* Core Skills removed as requested */}
                   </div>
 
                   <div>
@@ -132,9 +137,9 @@ export default function Home() {
               <div>
                 <h4 className="font-semibold">Software Skill</h4>
                 <div className="flex flex-wrap gap-2 mt-2">
-                  {['figma','illustrator','photoshop','ai','canva','vn','cursor'].map((icon) => (
-                    <div key={icon} className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
-                      <img src={`/icons/${icon}.svg`} alt={icon} className="w-5 h-5" />
+                  {['Figma','Illustrator','Photoshop','AI Tools','Canva','VN','Cursor'].map((name) => (
+                    <div key={name} className="px-3 py-1 bg-white rounded-full text-sm font-medium text-zinc-800 border border-zinc-100">
+                      {name}
                     </div>
                   ))}
                 </div>
@@ -188,19 +193,19 @@ export default function Home() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
           {[
-            { title: 'Inlined Outfits — E-commerce Platform (UI/UX Design)', img: '/projects/inlined-outfits.png', link: 'https://www.figma.com/design/KmlWOkLfAaPPtntpHOVGJB/E-Commerce?m=auto&t=kPElFUfJBrDM7UT1-6' },
-            { title: 'English Learning App — Mobile App UI', img: '/projects/english-learning-app.png', link: 'https://www.figma.com/design/t53udivnrtPXe9L8bwkWyb/learnbuddy?node-id=0-1&t=QPt8SFjvqyoyZp93-1' },
-            { title: 'LearnBuddy — Landing Page Design', img: '/projects/learnbuddy-landing.png', link: 'https://www.figma.com/design/t53udivnrtPXe9L8bwkWyb/learnbuddy?node-id=0-1&t=QPt8SFjvqyoyZp93-1' },
-            { title: 'EdSpir AI — Product Landing Page', img: '/projects/edspir-ai.png', link: 'https://www.figma.com/design/PJn4d2lSlt43U4vquafmab/edspir?node-id=0-1&t=sDlTCJwM79YbwQxi-1' },
-            { title: 'EdSpir Grow — Consultancy Website', img: '/projects/edspir-grow.png', link: 'https://www.figma.com/design/PJn4d2lSlt43U4vquafmab/edspir?node-id=0-1&t=sDlTCJwM79YbwQxi-1' },
-            { title: 'Ziovy — AI-Based Loyalty Platform', img: '/projects/ziovy.png', link: 'https://www.figma.com/design/B0TqVPTKZVp9CxRwOWyqkP/landing-page-new?node-id=0-1&t=LvvpoyPRsPaADVOf-1' },
-            { title: 'Ziovy Studio — AI Prompt Generation Tool', img: '/projects/ziovy-studio.png', link: 'https://www.figma.com/design/B0TqVPTKZVp9CxRwOWyqkP/landing-page-new?node-id=0-1&t=LvvpoyPRsPaADVOf-1' },
-            { title: 'Ziovy Dashboard — Admin & Analytics', img: '/projects/ziovy-dashboard.png', link: 'https://www.figma.com/design/ayYvwUUoz5L6Q3ENQ62kqB/dashboard?m=auto&t=kPElFUfJBrDM7UT1-6' },
-            { title: 'Ziovy Widget — Floating Widget (Shopify)', img: '/projects/ziovy-widget.png', link: 'https://www.figma.com/design/WF4ZyvdoLyJmp5ErvqV96L/floating-widget?node-id=0-1&t=u2VYLyK3j5KUk85p-1' },
-            { title: 'German Learning App — Mobile App UI', img: '/projects/german-app.png', link: 'https://www.figma.com/design/KFAHklLIamFjYqxTJxqdQk/mobile-app?m=auto&t=kPElFUfJBrDM7UT1-6' },
-            { title: 'German App Landing — Landing Page', img: '/projects/german-landing.png', link: 'https://www.figma.com/design/fHohl5GjLNgMOLRPnhP1wh/Skyhigh-landing?m=auto&t=kPElFUfJBrDM7UT1-6' },
-            { title: 'ChainArch — Smart Contract Automation Platform', img: '/projects/chainarch.png', link: 'https://www.figma.com/design/1COM4IkVGPh6HA2lzMttXV/Automation?m=auto&t=kPElFUfJBrDM7UT1-6' },
-            { title: 'Automation Agency — Corporate Site', img: '/projects/automation-agency.png', link: 'https://www.figma.com/design/g0KBObCHgjowIWpmZGfPc5/auto-?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'Inlined Outfits — E-commerce Platform (UI/UX Design)', img: '/thumbnails/inlined%20outfits.png', link: 'https://www.figma.com/design/KmlWOkLfAaPPtntpHOVGJB/E-Commerce?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'English Learning App — Mobile App UI', img: '/thumbnails/english%20learning%20app.png', link: 'https://www.figma.com/design/t53udivnrtPXe9L8bwkWyb/learnbuddy?node-id=0-1&t=QPt8SFjvqyoyZp93-1' },
+            { title: 'LearnBuddy — Landing Page Design', img: '/thumbnails/learnbuddy%20landing.png', link: 'https://www.figma.com/design/t53udivnrtPXe9L8bwkWyb/learnbuddy?node-id=0-1&t=QPt8SFjvqyoyZp93-1' },
+            { title: 'EdSpir AI — Product Landing Page', img: '/thumbnails/edspir%20AI.png', link: 'https://www.figma.com/design/PJn4d2lSlt43U4vquafmab/edspir?node-id=0-1&t=sDlTCJwM79YbwQxi-1' },
+            { title: 'EdSpir Grow — Consultancy Website', img: '/thumbnails/edspir%20grow.png', link: 'https://www.figma.com/design/PJn4d2lSlt43U4vquafmab/edspir?node-id=0-1&t=sDlTCJwM79YbwQxi-1' },
+            { title: 'Ziovy — AI-Based Loyalty Platform', img: '/thumbnails/ziovy.png', link: 'https://www.figma.com/design/B0TqVPTKZVp9CxRwOWyqkP/landing-page-new?node-id=0-1&t=LvvpoyPRsPaADVOf-1' },
+            { title: 'Ziovy Studio — AI Prompt Generation Tool', img: '/thumbnails/Ziovy%20studio.png', link: 'https://www.figma.com/design/B0TqVPTKZVp9CxRwOWyqkP/landing-page-new?node-id=0-1&t=LvvpoyPRsPaADVOf-1' },
+            { title: 'Ziovy Dashboard — Admin & Analytics', img: '/thumbnails/ziovy%20dashboard.png', link: 'https://www.figma.com/design/ayYvwUUoz5L6Q3ENQ62kqB/dashboard?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'Ziovy Widget — Floating Widget (Shopify)', img: '/thumbnails/ziovy%20widget.png', link: 'https://www.figma.com/design/WF4ZyvdoLyJmp5ErvqV96L/floating-widget?node-id=0-1&t=u2VYLyK3j5KUk85p-1' },
+            { title: 'German Learning App — Mobile App UI', img: '/thumbnails/german%20app.png', link: 'https://www.figma.com/design/KFAHklLIamFjYqxTJxqdQk/mobile-app?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'German App Landing — Landing Page', img: '/thumbnails/german%20app%20landing.png', link: 'https://www.figma.com/design/fHohl5GjLNgMOLRPnhP1wh/Skyhigh-landing?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'ChainArch — Smart Contract Automation Platform', img: '/thumbnails/chainarch.png', link: 'https://www.figma.com/design/1COM4IkVGPh6HA2lzMttXV/Automation?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'Automation Agency — Corporate Site', img: '/thumbnails/automation%20agency.png', link: 'https://www.figma.com/design/g0KBObCHgjowIWpmZGfPc5/auto-?m=auto&t=kPElFUfJBrDM7UT1-6' },
           ].map((p) => (
             <article key={p.title} className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
               <a href={p.link} target="_blank" rel="noopener noreferrer" className="block">
