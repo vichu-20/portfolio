@@ -1,4 +1,3 @@
-// ...existing code...
 import React from "react";
 
 export default function Home() {
@@ -7,38 +6,42 @@ export default function Home() {
       {/* subtle top border like the design */}
       <div className="absolute left-0 right-0 top-0 h-[6px] bg-[#222] opacity-5" />
 
-  {/* HERO */}
-  <header className="relative">
-  <div className="max-w-6xl mx-auto px-8 py-16 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+      {/* HERO */}
+      <header className="relative">
+        <div className="max-w-6xl mx-auto px-6 md:px-8 py-12 md:py-16 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
           <div className="md:col-span-7 space-y-4">
             <div className="inline-flex items-center gap-3">
               <span className="w-9 h-9 rounded-full bg-[#ffb400] shadow-md" />
-            
+              <span className="text-sm text-zinc-700">Creative Visual</span>
             </div>
 
-            <h1 className="text-[96px] leading-[0.85] font-extrabold tracking-tight text-[#222]">
-              <span className="inline-block mr-6">PORT</span>
-              <span className="block ml-20">FOLIO<span className="text-[#ffb400]">.</span></span>
+            <h1 className="text-4xl md:text-[96px] md:leading-[0.85] leading-tight font-extrabold tracking-tight text-[#222]">
+              <span className="inline-block mr-4 md:mr-6">PORTO</span>
+              <span className="block md:ml-20">FOLIO<span className="text-[#ffb400]">.</span></span>
             </h1>
 
-            
+            <p className="text-sm md:text-base text-zinc-600 mt-2">Selected Best · Graphic Design Unit 2025</p>
 
-            <div className="mt-8 text-zinc-500 text-sm flex items-center gap-6">
+            <div className="mt-6 md:mt-8 text-zinc-500 text-sm flex items-center gap-6">
               <div className="flex items-center gap-4">
-                <div className="w-10 h-10 rounded-full border border-zinc-300 flex items-center justify-center text-xs">01</div>
+                <div className="w-10 h-10 rounded-full border border-zinc-300 flex items-center justify-center text-xs">{"01"}</div>
                 <div className="font-medium">Athul Vishnu</div>
               </div>
-              <div className="text-xs text-zinc-400">UI UX Designer · Digital Marketing</div>
+              <div className="text-xs text-zinc-400">UI/UX Designer · Digital Marketing</div>
             </div>
           </div>
 
           <div className="md:col-span-5 relative flex md:justify-end justify-center">
             <div className="relative md:w-[340px] md:h-[340px] w-full h-auto rounded-xl overflow-visible">
-              {/* big circular outline */}
-              <div className="absolute -left-24 -top-16 w-[420px] h-[420px] rounded-full border-4 border-zinc-300/30" />
+              {/* decorative circular outline on large screens */}
+              <div className="absolute -left-24 -top-16 w-[420px] h-[420px] rounded-full border-4 border-zinc-300/30 hidden md:block" />
 
-              {/* image placed directly (no extra wrapper div) */}
-              <img src="/images/img1.png" alt="profile" className="md:absolute md:right-6 md:top-14 md:w-[400px] md:h-[360px] w-full h-auto object-cover rounded-[36px] " />
+              {/* main profile image — allow it to overflow to create the 'popping' effect */}
+              <img
+                src="/images/img1.png"
+                alt="Athul Vishnu"
+                className="md:absolute md:right-6 md:top-14 md:w-[400px] md:h-[360px] w-72 h-64 object-cover rounded-[28px] shadow-lg md:-translate-y-10"
+              />
             </div>
           </div>
         </div>
@@ -46,52 +49,61 @@ export default function Home() {
         {/* small yellow dot */}
         <div className="absolute left-6 top-6 w-3 h-3 rounded-full bg-[#ffb400]" />
 
-        {/* right vertical rotated text */}
+        {/* right vertical rotated text (decorative) */}
         <div className="absolute right-0 top-0 bottom-0 flex items-center pr-2">
-          <div className="rotate-90 origin-right text-zinc-500 text-xs tracking-[6px]"></div>
+          <div className="hidden md:block rotate-90 origin-right text-zinc-500 text-xs tracking-[6px]">A T • 2 0 2 6</div>
         </div>
       </header>
 
       {/* ABOUT */}
-      <section className="max-w-6xl mx-auto px-8 py-12 relative">
-        {/* background watermark numbers */}
-        <div className="absolute left-0 top-6 text-[220px] font-extrabold text-zinc-200 opacity-20 select-none pointer-events-none">01</div>
+      <section className="max-w-6xl mx-auto px-6 md:px-8 py-12 relative">
+        {/* background watermark numbers (use string expression to avoid parser issues) */}
+        <div className="hidden md:block absolute left-0 top-6 text-[220px] font-extrabold text-zinc-200 opacity-20 select-none pointer-events-none">{"01"}</div>
 
-        <div className="bg-white rounded-xl shadow-sm p-8 grid grid-cols-12 gap-8 items-start relative z-10">
-          <div className="col-span-4">
+        <div className="bg-white rounded-xl shadow-sm p-6 md:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-start relative z-10">
+          <div className="md:col-span-4">
             <div className="bg-[#ffb400] rounded-lg p-4 inline-block shadow-md">
-              <img src="/images/img2.png" alt="small" className="rounded-md object-cover w-[240px] h-[240px]" />
+              <img src="/images/img2.png" alt="Athul small" className="rounded-md object-cover w-36 h-36 md:w-[240px] md:h-[240px]" />
             </div>
 
             <div className="mt-6">
               <h3 className="text-sm font-semibold">Let's Work Together :</h3>
-              <div className="mt-3 flex gap-4 items-start">
-                <div className="w-24">
-                  <img src="/icons/qr.svg" alt="qr" className="w-20 h-20 bg-white p-1 rounded-md shadow-inner" />
+              <div className="mt-3 flex flex-col gap-3">
+                <div className="flex items-center gap-3">
+                  <a href="https://www.instagram.com/_vichu_20/" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
+                    <img src="/icons/instagram.svg" alt="instagram" className="w-5 h-5" />
+                  </a>
+                  <a href="https://x.com/vichu_20" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
+                    <img src="/icons/twitter.svg" alt="twitter" className="w-5 h-5" />
+                  </a>
+                  <a href="https://www.linkedin.com/in/athulvishnu" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
+                    <img src="/icons/linkedin.svg" alt="linkedin" className="w-5 h-5" />
+                  </a>
                 </div>
-                <ul className="text-sm text-zinc-700 mt-0 space-y-1">
-                  <li>Athulvishnu4601@gmail.com</li>
+
+                <ul className="text-sm text-zinc-700 mt-2 space-y-1">
+                  <li>athulvishnu4601@gmail.com</li>
                   <li>+91 6238727259</li>
-                  <li></li>
                 </ul>
               </div>
             </div>
           </div>
 
-          <div className="col-span-8">
+          <div className="md:col-span-8">
             <div className="flex items-center justify-between">
-              <h2 className="text-3xl font-extrabold">"" HELLO.</h2>
+              <h2 className="text-3xl font-extrabold">HELLO.</h2>
               <div className="text-sm text-zinc-500">About</div>
             </div>
 
-            <p className="mt-4 text-zinc-700">I’m Athul Vishnu K V, a self-taught UI/UX Designer from Kerala with hands-on experience across UI/UX design, digital marketing, SEO, content creation, and cross-functional collaboration.
+            <p className="mt-4 text-zinc-700 text-sm md:text-base">
+              I’m Athul Vishnu K V, a self-taught UI/UX Designer from Kerala with hands-on experience across UI/UX design, digital marketing, SEO, content
+              creation, and cross-functional collaboration. I design clear, intuitive, and scalable digital experiences that balance user needs, business goals,
+              and technical feasibility. My work goes beyond visuals — I focus on problem-solving, usability, and growth-driven design decisions. From research
+              and wireframes to high-fidelity UI and developer handoff, I enjoy owning the entire design lifecycle and turning ideas into impactful digital
+              products.
+            </p>
 
-I design clear, intuitive, and scalable digital experiences that balance user needs, business goals, and technical feasibility. My work goes beyond visuals — I focus on problem-solving, usability, and growth-driven design decisions.
-
-From research and wireframes to high-fidelity UI and developer handoff, I enjoy owning the entire design lifecycle and turning ideas into impactful digital products.
-</p>
-
-            <div className="mt-6 grid grid-cols-2 gap-6">
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
                 <h4 className="font-semibold">Education</h4>
                 <div className="text-sm text-zinc-600 mt-2 space-y-3">
@@ -119,7 +131,7 @@ From research and wireframes to high-fidelity UI and developer handoff, I enjoy 
 
               <div>
                 <h4 className="font-semibold">Software Skill</h4>
-                <div className="flex gap-2 mt-2">
+                <div className="flex flex-wrap gap-2 mt-2">
                   {['figma','illustrator','photoshop','ai','canva','vn','cursor'].map((icon) => (
                     <div key={icon} className="w-9 h-9 bg-white rounded-md flex items-center justify-center shadow-sm">
                       <img src={`/icons/${icon}.svg`} alt={icon} className="w-5 h-5" />
@@ -132,28 +144,28 @@ From research and wireframes to high-fidelity UI and developer handoff, I enjoy 
             <div className="mt-8">
               <h4 className="font-semibold">Working Experience</h4>
               <ul className="text-sm text-zinc-700 mt-3 space-y-2">
-                <li>ZioVy- UI UX Designer & Digital Marketing (2025 - Present)</li>
-                <li>UI UX Designer — Freelance (2024- 2025)</li>
+                <li>ZioVy - UI/UX Designer & Digital Marketing (2025 - Present)</li>
+                <li>UI/UX Designer — Freelance (2024 - 2025)</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      {/* TABLE OF CONTENT */}
-      <section className="max-w-6xl mx-auto px-8 py-12 relative">
-        <div className="absolute left-0 top-0 text-[220px] font-extrabold text-zinc-200 opacity-16 select-none pointer-events-none">02</div>
+      {/* TABLE OF CONTENT (UI/UX-focused) */}
+      <section className="max-w-6xl mx-auto px-6 md:px-8 py-12 relative">
+        <div className="hidden md:block absolute left-0 top-0 text-[220px] font-extrabold text-zinc-200 opacity-16 select-none pointer-events-none">{"02"}</div>
 
         <div className="text-center mb-8 relative z-10">
           <h3 className="text-4xl font-extrabold">TABLE <span className="bg-[#ffb400] px-2 rounded-sm text-black">OF</span> CONTENT</h3>
         </div>
 
-        <div className="grid grid-cols-4 gap-6 relative z-10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 relative z-10">
           {[
-            { title: "Graphic Design", icon: "/icons/graphic.svg" },
-            { title: "Photographer", icon: "/icons/camera.svg" },
-            { title: "Videographer", icon: "/icons/video.svg" },
-            { title: "Video & Photo Editor", icon: "/icons/edit.svg" },
+            { title: 'UX Research', icon: '/icons/research.svg' },
+            { title: 'Interaction Design', icon: '/icons/interaction.svg' },
+            { title: 'Prototyping', icon: '/icons/prototype.svg' },
+            { title: 'User Testing', icon: '/icons/testing.svg' },
           ].map((item) => (
             <div key={item.title} className="bg-[#ffb400] rounded-3xl p-6 flex flex-col items-center gap-4 shadow-md">
               <div className="w-28 h-20 bg-white/95 rounded-lg flex items-center justify-center shadow-inner">
@@ -166,8 +178,8 @@ From research and wireframes to high-fidelity UI and developer handoff, I enjoy 
       </section>
 
       {/* PROJECTS */}
-      <section className="max-w-6xl mx-auto px-8 py-12 relative">
-        <div className="absolute left-0 top-0 text-[220px] font-extrabold text-zinc-200 opacity-12 select-none pointer-events-none">03</div>
+      <section className="max-w-6xl mx-auto px-6 md:px-8 py-12 relative">
+        <div className="hidden md:block absolute left-0 top-0 text-[220px] font-extrabold text-zinc-200 opacity-12 select-none pointer-events-none">{"03"}</div>
 
         <div className="text-center mb-8 relative z-10">
           <h3 className="text-4xl font-extrabold">PROJECTS</h3>
@@ -176,19 +188,22 @@ From research and wireframes to high-fidelity UI and developer handoff, I enjoy 
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
           {[
-            { title: 'Inlined Outfits — E-commerce Platform (UI/UX Design)', img: '/projects/placeholder.svg' },
-            { title: 'English Learning App — Mobile App UI', img: '/projects/placeholder.svg' },
-            { title: 'Learn Buddy — Landing Page Design', img: '/projects/placeholder.svg' },
-            { title: 'EdSpir AI — Product Landing Page', img: '/projects/placeholder.svg' },
-            { title: 'EdSpir Grow — Consultancy Website', img: '/projects/placeholder.svg' },
-            { title: 'Ziovy — AI-Based Loyalty Platform', img: '/projects/placeholder.svg' },
-            { title: 'Ziovy Studio — AI Prompt Generation Tool', img: '/projects/placeholder.svg' },
-            { title: 'Ziovy Loyalty Widget — Shopify Application', img: '/projects/placeholder.svg' },
-            { title: 'German Learning App — Mobile App & Landing Page UI', img: '/projects/placeholder.svg' },
-            { title: 'ChainArch — Smart Contract Automation Platform', img: '/projects/placeholder.svg' },
+            { title: 'Inlined Outfits — E-commerce Platform (UI/UX Design)', img: '/projects/inlined-outfits.png', link: 'https://www.figma.com/design/KmlWOkLfAaPPtntpHOVGJB/E-Commerce?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'English Learning App — Mobile App UI', img: '/projects/english-learning-app.png', link: 'https://www.figma.com/design/t53udivnrtPXe9L8bwkWyb/learnbuddy?node-id=0-1&t=QPt8SFjvqyoyZp93-1' },
+            { title: 'LearnBuddy — Landing Page Design', img: '/projects/learnbuddy-landing.png', link: 'https://www.figma.com/design/t53udivnrtPXe9L8bwkWyb/learnbuddy?node-id=0-1&t=QPt8SFjvqyoyZp93-1' },
+            { title: 'EdSpir AI — Product Landing Page', img: '/projects/edspir-ai.png', link: 'https://www.figma.com/design/PJn4d2lSlt43U4vquafmab/edspir?node-id=0-1&t=sDlTCJwM79YbwQxi-1' },
+            { title: 'EdSpir Grow — Consultancy Website', img: '/projects/edspir-grow.png', link: 'https://www.figma.com/design/PJn4d2lSlt43U4vquafmab/edspir?node-id=0-1&t=sDlTCJwM79YbwQxi-1' },
+            { title: 'Ziovy — AI-Based Loyalty Platform', img: '/projects/ziovy.png', link: 'https://www.figma.com/design/B0TqVPTKZVp9CxRwOWyqkP/landing-page-new?node-id=0-1&t=LvvpoyPRsPaADVOf-1' },
+            { title: 'Ziovy Studio — AI Prompt Generation Tool', img: '/projects/ziovy-studio.png', link: 'https://www.figma.com/design/B0TqVPTKZVp9CxRwOWyqkP/landing-page-new?node-id=0-1&t=LvvpoyPRsPaADVOf-1' },
+            { title: 'Ziovy Dashboard — Admin & Analytics', img: '/projects/ziovy-dashboard.png', link: 'https://www.figma.com/design/ayYvwUUoz5L6Q3ENQ62kqB/dashboard?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'Ziovy Widget — Floating Widget (Shopify)', img: '/projects/ziovy-widget.png', link: 'https://www.figma.com/design/WF4ZyvdoLyJmp5ErvqV96L/floating-widget?node-id=0-1&t=u2VYLyK3j5KUk85p-1' },
+            { title: 'German Learning App — Mobile App UI', img: '/projects/german-app.png', link: 'https://www.figma.com/design/KFAHklLIamFjYqxTJxqdQk/mobile-app?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'German App Landing — Landing Page', img: '/projects/german-landing.png', link: 'https://www.figma.com/design/fHohl5GjLNgMOLRPnhP1wh/Skyhigh-landing?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'ChainArch — Smart Contract Automation Platform', img: '/projects/chainarch.png', link: 'https://www.figma.com/design/1COM4IkVGPh6HA2lzMttXV/Automation?m=auto&t=kPElFUfJBrDM7UT1-6' },
+            { title: 'Automation Agency — Corporate Site', img: '/projects/automation-agency.png', link: 'https://www.figma.com/design/g0KBObCHgjowIWpmZGfPc5/auto-?m=auto&t=kPElFUfJBrDM7UT1-6' },
           ].map((p) => (
             <article key={p.title} className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-              <a href="#" className="block">
+              <a href={p.link} target="_blank" rel="noopener noreferrer" className="block">
                 <div className="w-full h-48 bg-zinc-100 overflow-hidden flex items-center justify-center">
                   <img src={p.img} alt={p.title} className="object-cover w-full h-full" />
                 </div>
